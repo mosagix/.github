@@ -2,6 +2,19 @@
 
 Use this table when a Mosagix project is ready to live in the organisation. Do not publish a personal `xhalif*` name as the public Mosagix repo.
 
+## Already public
+
+| Name | What it is |
+| --- | --- |
+| [`.github`](https://github.com/mosagix/.github) | Profil et politiques de l’organisation |
+| [`safework-ai`](https://github.com/mosagix/safework-ai) | Plateforme de sécurité EPI (vision, FastAPI, React) |
+| [`mimir`](https://github.com/mosagix/mimir) | Copilote vocal local, français d’abord |
+| [`MaxinusIA`](https://github.com/mosagix/MaxinusIA) | Assistant vocal local (Ollama, Whisper, Kokoro) |
+
+Prefer lowercase hyphenated names for **new** repos (`safework-ai`, not `SafeWorkAI`). `MaxinusIA` stays as-is to avoid breaking clones.
+
+## Not public yet (personal accounts)
+
 | Future name | What it is | Today (personal, still private) |
 | --- | --- | --- |
 | `website` | Site public [mosagix.com](https://www.mosagix.com) | `Salif50/xhalifweb` |

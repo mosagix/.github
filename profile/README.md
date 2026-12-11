@@ -21,6 +21,14 @@ We design, train and deploy models, agents and products that hold in the African
 - Logiciels métier en production (agriculture, restauration, commerce, juridique, santé)
 - Intégration dans les outils que les équipes utilisent déjà
 
+### Dépôts publics / Public repositories
+
+- [`safework-ai`](https://github.com/mosagix/safework-ai) — sécurité EPI sur site, vision + FastAPI + React
+- [`mimir`](https://github.com/mosagix/mimir) — copilote vocal local, français d’abord
+- [`MaxinusIA`](https://github.com/mosagix/MaxinusIA) — assistant vocal local (Ollama, Whisper, Kokoro)
+
+Le site [mosagix.com](https://www.mosagix.com) et les produits métier (AgriHubX, Restora, Sellix, JIA, Caisx, AnatomyX) arriveront dans cette organisation quand ils seront prêts à être publiés.
+
 ### Organisation
 
 | Équipe | Rôle |
